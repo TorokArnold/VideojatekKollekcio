@@ -1,0 +1,16 @@
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\bin\Debug\net8.0-windows\Videójáték Kollekció.exe
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\bin\Debug\net8.0-windows\Videójáték Kollekció.deps.json
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\bin\Debug\net8.0-windows\Videójáték Kollekció.runtimeconfig.json
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\bin\Debug\net8.0-windows\Videójáték Kollekció.dll
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\bin\Debug\net8.0-windows\Videójáték Kollekció.pdb
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték_Kollekció.Form1.resources
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték Kollekció.csproj.GenerateResource.cache
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték Kollekció.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték Kollekció.AssemblyInfoInputs.cache
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték Kollekció.AssemblyInfo.cs
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték Kollekció.csproj.CoreCompileInputs.cache
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték Kollekció.dll
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\refint\Videójáték Kollekció.dll
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték Kollekció.pdb
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\Videójáték Kollekció.genruntimeconfig.cache
+C:\Users\torokarnold\source\repos\Videójáték Kollekció\Videójáték Kollekció\obj\Debug\net8.0-windows\ref\Videójáték Kollekció.dll
